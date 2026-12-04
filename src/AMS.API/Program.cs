@@ -2,8 +2,6 @@ using AMS.API;
 
 using Scalar.AspNetCore;
 
-using static AMS.API.Data.AppDbContextInitializer;
-
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.

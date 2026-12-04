@@ -53,7 +53,7 @@
         {
             public void MapEndpoint(IEndpointRouteBuilder endpoints)
             {
-                endpoints.MapGet("categories/{categoryId:guid}/models", async (Guid categoryId, IMediator mediator, CancellationToken ct) =>
+                endpoints.MapGet("categories/{categoryId:guid}/models", async (Guid categoryId, IMediator mediator, CancellationToken ct = default) =>
                 {
                     var query = new Query(categoryId);
                     Result<List<ModelDto>> result = await mediator.Send(query, ct);

@@ -45,7 +45,6 @@ public static class CreateCategory
         }
     }
 
-    public sealed record CreateCategoryRequest(string Name, CategoryType Type);
     public sealed class Endpoint : IEndpoint
     {
         public void MapEndpoint(IEndpointRouteBuilder app)

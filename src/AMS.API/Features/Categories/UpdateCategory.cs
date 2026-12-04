@@ -56,7 +56,6 @@
                 return Result.Updated;
             }
         }
-        public sealed record UpdateCategoryRequest(Guid Id, string Name, CategoryType Type);
         public sealed class Endpoint : IEndpoint
         {
             public void MapEndpoint(IEndpointRouteBuilder app)
